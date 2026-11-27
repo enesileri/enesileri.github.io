@@ -57,6 +57,36 @@ Pikap; iki deck'li DJ stüdyosu, tempo ve anahtar uyumunu ayarlayan Akıllı Mix
 Kategori: Müzik ve Ses. Paket: com.nextapps.pikap.
 Gizlilik: https://enesileri.github.io/nextapps-legal/pikap/
 
+### Yörünge: Tek Dokunuş Oyunu
+
+Yörünge, ekrana dokunarak topu iç ve dış yörünge arasında geçirdiğin, engellerden kaçıp kristal topladığın ücretsiz ve internetsiz bir tek dokunuş refleks oyunudur.
+
+- Tek parmakla oynanır
+- Her seviyede daha hızlı top ve dönen engeller
+- Hızlı bitirene 3 yıldız
+- İnternetsiz, hesap gerektirmez
+
+**Yörünge nasıl oynanır?** Top merkezin etrafında döner; ekrana dokununca diğer yörüngeye geçer. Engellere çarpmadan tüm kristalleri topla.
+**İnternetsiz oynanır mı?** Evet, Yörünge internet olmadan oynanır.
+
+Kategori: Arcade. Paket: com.nextapps.yorunge.
+Gizlilik: https://enesileri.github.io/nextapps-legal/yorunge/
+
+### Dolu Dolu: Doldurma Oyunu
+
+Dolu Dolu, banttan gelen bardakları basılı tutarak doldurup sarı iki çizginin arasında bıraktığın ücretsiz ve internetsiz bir zamanlama oyunudur.
+
+- Basılı tut, doldur, bırak
+- Değişen bardak boyları ve hızlanan bant
+- Tam ortaya doldurana daha çok yıldız
+- İnternetsiz, hesap gerektirmez
+
+**Dolu Dolu nasıl oynanır?** Bardak musluğun altına gelince ekrana basılı tut; sıvı sarı iki çizginin arasına gelince parmağını kaldır. Taşırırsan can gider.
+**İnternetsiz oynanır mı?** Evet, Dolu Dolu internet olmadan oynanır.
+
+Kategori: Gündelik. Paket: com.nextapps.doludolu.
+Gizlilik: https://enesileri.github.io/nextapps-legal/doludolu/
+
 ### Bilye Rayı: Renk Sıralama
 
 Bilye Rayı, tüplerdeki bilyeleri dönen bir raya bırakıp her rengi kendi kutusuna sıraladığın, internetsiz oynanan ücretsiz bir renk sıralama bulmaca oyunudur.
