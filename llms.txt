@@ -1,0 +1,25 @@
+# NextApps
+
+> NextApps, Türkçe ve ücretsiz Android uygulamaları geliştiren bağımsız bir stüdyodur. Uygulamaların çoğu hesap gerektirmez ve verileri cihazda tutar.
+
+İletişim: support.nextapps@gmail.com
+
+## Uygulamalar
+
+- [Kumbara: Harcama Takibi](https://enesileri.github.io/apps/kumbara/): Kumbara, banka kartı harcamalarını banka bildirimlerinden otomatik kaydeden ve her akşam tek dokunuşla onaylatan ücretsiz bir harcama ve bütçe takip uygulamasıdır. (yakında)
+- [Piyasa: Altın, Döviz, Borsa](https://enesileri.github.io/apps/piyasa/): Piyasa; gram altın, çeyrek altın, dolar, euro, Borsa İstanbul ve kripto para fiyatlarını tek ekranda gösteren, portföy ve fiyat alarmı sunan ücretsiz bir piyasa takip uygulamasıdır. (yakında)
+- [Pikap: DJ Stüdyosu ve Akademi](https://enesileri.github.io/apps/pikap/): Pikap; iki deck'li DJ stüdyosu, tempo ve anahtar uyumunu ayarlayan Akıllı Mix, kendi sesinle cover ve şarkı üreten Sesim modu ile adım adım DJ dersleri sunan bir müzik uygulamasıdır. (yakında)
+- [Bilye Rayı: Renk Sıralama](https://enesileri.github.io/apps/bilyerayi/): Bilye Rayı, tüplerdeki bilyeleri dönen bir raya bırakıp her rengi kendi kutusuna sıraladığın, internetsiz oynanan ücretsiz bir renk sıralama bulmaca oyunudur. (yakında)
+- [66 Günde: Alışkanlık Koçu](https://enesileri.github.io/apps/altmisaltigunde/): 66 Günde, tek bir hedef için 66 gün boyunca kısa ders, alıştırma ve aralıklı tekrarla yeni bir alışkanlık edinmeni sağlayan bir alışkanlık koçu uygulamasıdır. Google Play: https://play.google.com/store/apps/details?id=com.nextapps.altmisaltigunde
+- [Hüdhüd: Namaz Vakti ve Elif-Ba](https://enesileri.github.io/apps/hudhud/): Hüdhüd; Diyanet yöntemiyle namaz vakitleri, ezan bildirimi, kıble pusulası, imsakiye, zikirmatik, kaza namazı takibi ve Elif-Ba dersleri sunan internetsiz bir uygulamadır. Google Play: https://play.google.com/store/apps/details?id=com.nextapps.hudhud
+- [Kasada Şok Olma: Sepet Hesabı](https://enesileri.github.io/apps/kasadasokolma/): Kasada Şok Olma, market etiketlerini kamerayla tarayıp sepet toplamını kasaya gelmeden gösteren, internetsiz çalışan bir sepet hesaplama uygulamasıdır. Google Play: https://play.google.com/store/apps/details?id=com.nextapps.kasadasokolma
+- [Kelime Avı: Kelime Oyunu](https://enesileri.github.io/apps/kelimeavi/): Kelime Avı, Türkçe Passaparola ve günlük çengel bulmaca içeren, seri ve rekor tutan ücretsiz bir kelime oyunudur. Google Play: https://play.google.com/store/apps/details?id=com.nextapps.kelimeavi
+- [Kombinle: Dolap ve Kombin](https://enesileri.github.io/apps/kombinle/): Kombinle, kıyafetlerini fotoğrafla dijital dolabına ekleyip havaya ve gideceğin yere göre kombin önerisi alabildiğin bir dolap uygulamasıdır. Google Play: https://play.google.com/store/apps/details?id=com.nextapps.kombinle
+- [Koro: Konser Eşlikçisi](https://enesileri.github.io/apps/koro/): Koro, konsere hazırlanmanı ve konserde eşlik etmeni sağlayan bir konser eşlikçisidir: setlist hazırlar, şarkıları prova modunda tekrarlatır, konserde fener ve çakmak ekranı sunar. Google Play: https://play.google.com/store/apps/details?id=com.nextapps.koro
+- [Lisan: Oyunlarla İngilizce](https://enesileri.github.io/apps/lisan/): Lisan, günde 5 dakikalık kelime oyunları, şarkılar ve bulmacalarla A1'den C2'ye İngilizce öğreten bir dil öğrenme uygulamasıdır. Google Play: https://play.google.com/store/apps/details?id=com.nextapps.lisan
+- [Yanında: İlaç ve Yaşlı Bakımı](https://enesileri.github.io/apps/yaninda/): Yanında, aile çemberinin büyüklerin ilaç hatırlatmalarını, günlük durumunu ve acil yardım çağrılarını tek yerden takip etmesini sağlayan bir bakım uygulamasıdır. (yakında)
+
+## Daha fazla
+
+- [Tüm ayrıntılar](https://enesileri.github.io/llms-full.txt)
+- [Uygulama listesi](https://enesileri.github.io/apps/)

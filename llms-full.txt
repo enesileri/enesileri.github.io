@@ -1,0 +1,184 @@
+# NextApps
+
+> NextApps, Türkçe ve ücretsiz Android uygulamaları geliştiren bağımsız bir stüdyodur. Uygulamaların çoğu hesap gerektirmez ve verileri cihazda tutar.
+
+İletişim: support.nextapps@gmail.com
+
+## Uygulamalar
+
+### Kumbara: Harcama Takibi
+
+Kumbara, banka kartı harcamalarını banka bildirimlerinden otomatik kaydeden ve her akşam tek dokunuşla onaylatan ücretsiz bir harcama ve bütçe takip uygulamasıdır.
+
+- Türk bankalarının kart harcaması bildirimlerinden tutar ve işyerini otomatik kaydeder
+- Gün sonu kontrolü: akşam tek dokunuşla onay
+- Kategori limitleri, haftalık grafik ve kategori dağılımı
+- Öğrenci, aile ya da tek kişi için kurulum
+- Hesap gerekmez, veriler telefonda kalır
+
+**Harcamalarımı otomatik nasıl takip ederim?** Kumbara'ya bildirim erişimi verdiğinde banka uygulamanın kart harcaması bildiriminden tutar ve işyeri otomatik kaydedilir; akşam bir bildirimle onaylarsın.
+**Kumbara şifremi ya da tek kullanımlık kodumu okur mu?** Hayır. Şifre ve tek kullanımlık kod içeren bildirimler yok sayılır, diğer uygulamaların bildirimleri işlenmez.
+**Verilerim nerede saklanıyor?** Tüm kayıtlar yalnızca telefonunda saklanır, sunucuya gönderilmez.
+
+Kategori: Finans. Paket: com.nextapps.kumbara.
+Gizlilik: https://enesileri.github.io/nextapps-legal/kumbara/
+
+### Piyasa: Altın, Döviz, Borsa
+
+Piyasa; gram altın, çeyrek altın, dolar, euro, Borsa İstanbul ve kripto para fiyatlarını tek ekranda gösteren, portföy ve fiyat alarmı sunan ücretsiz bir piyasa takip uygulamasıdır.
+
+- Gram, çeyrek, yarım, tam, Cumhuriyet altını ve ons
+- Dolar, euro, sterlin ve başlıca kurlar; döviz ve altın çevirici
+- BIST 100, BIST 30 ve hisseler; Bitcoin ve büyük kripto paralar
+- Kâr/zarar gösteren portföy ve fiyat alarmı
+- Gün, hafta, ay, yıl grafikleri
+
+**Gram altın fiyatını nereden takip edebilirim?** Piyasa uygulamasının Altın sekmesi gram, çeyrek ve diğer altınların alış, satış ve günlük değişimini 60 saniyede bir yeniler.
+**Elimdeki altının ve dövizin değerini nasıl hesaplarım?** Portföy sekmesine miktar ve alış maliyetini gir; toplam değer ve kâr/zarar anlık hesaplanır.
+**Fiyatlar yatırım tavsiyesi mi?** Hayır. Fiyatlar herkese açık kaynaklardan gelir, gecikmeli olabilir ve yatırım tavsiyesi değildir.
+
+Kategori: Finans. Paket: com.nextapps.piyasa.
+Gizlilik: https://enesileri.github.io/nextapps-legal/piyasa/
+
+### Pikap: DJ Stüdyosu ve Akademi
+
+Pikap; iki deck'li DJ stüdyosu, tempo ve anahtar uyumunu ayarlayan Akıllı Mix, kendi sesinle cover ve şarkı üreten Sesim modu ile adım adım DJ dersleri sunan bir müzik uygulamasıdır.
+
+- İki deck: cue, hot cue, loop, sync, key lock, 3 bant EQ, crossfader
+- Akıllı Mix: tempo eşleme, harmonik (Camelot) uyum, bas değişimiyle geçiş
+- Sesim: 3 ses kaydıyla kendi sesinle cover ve kendi yazdığın şarkı
+- AI ile şarkı sözü düzeltme
+- DJ Akademisi: 8 ünite, 40 ders
+
+**Telefonda DJ olmayı nasıl öğrenirim?** Pikap'ın Akademi bölümü beatmatching, EQ, geçiş teknikleri ve harmonik mix konularını 40 kısa ders ve stüdyo görevleriyle öğretir.
+**Bir şarkıyı kendi sesimle nasıl söyletebilirim?** Sesim sekmesinde 3 kısa ses kaydı alırsın; yapay zekâ sana özel ses modeli hazırlar ve seçtiğin şarkıyı senin sesinle yeniden söyler. İlk 3 iş ücretsizdir.
+**Kendi şarkımı yazıp kendi sesimle söyletebilir miyim?** Evet. Sözleri yaz, istersen AI ile düzelt, tarzı seç; Pikap müziği üretip senin sesinle söyletir.
+
+Kategori: Müzik ve Ses. Paket: com.nextapps.pikap.
+Gizlilik: https://enesileri.github.io/nextapps-legal/pikap/
+
+### Bilye Rayı: Renk Sıralama
+
+Bilye Rayı, tüplerdeki bilyeleri dönen bir raya bırakıp her rengi kendi kutusuna sıraladığın, internetsiz oynanan ücretsiz bir renk sıralama bulmaca oyunudur.
+
+- Sınırsız seviye, giderek artan zorluk
+- Az hamleyle 3 yıldız
+- Renk körlüğüne uygun semboller
+- Tek elle ve internetsiz oynanır
+
+**Bilye Rayı nasıl oynanır?** Bir tüpe dokun; üstteki aynı renk bilyeler raya çıkar ve kendi rengindeki kutuya düşer. Ray dolmadan tüm kutuları doldur.
+**İnternetsiz oynanır mı?** Evet, Bilye Rayı internet olmadan oynanır.
+
+Kategori: Bulmaca. Paket: com.nextapps.bilyerayi.
+Gizlilik: https://enesileri.github.io/nextapps-legal/bilyerayi/
+
+### 66 Günde: Alışkanlık Koçu
+
+66 Günde, tek bir hedef için 66 gün boyunca kısa ders, alıştırma ve aralıklı tekrarla yeni bir alışkanlık edinmeni sağlayan bir alışkanlık koçu uygulamasıdır.
+
+- Her gün kısa ders ve alıştırma
+- Aralıklı tekrar ve 9 alıştırma türü
+- Seri ve ilerleme takibi
+- Hesap yok, veriler cihazda
+
+**Yeni bir alışkanlık edinmek ne kadar sürer?** Araştırmalar ortalama 66 gün gösteriyor; 66 Günde bu süreyi günlük kısa adımlara böler.
+
+Kategori: Eğitim. Paket: com.nextapps.altmisaltigunde. İndir: https://play.google.com/store/apps/details?id=com.nextapps.altmisaltigunde
+Gizlilik: https://enesileri.github.io/nextapps-legal/altmisaltigunde/
+
+### Hüdhüd: Namaz Vakti ve Elif-Ba
+
+Hüdhüd; Diyanet yöntemiyle namaz vakitleri, ezan bildirimi, kıble pusulası, imsakiye, zikirmatik, kaza namazı takibi ve Elif-Ba dersleri sunan internetsiz bir uygulamadır.
+
+- Diyanet yöntemiyle namaz vakitleri, internetsiz
+- Vakit başına ezan bildirimi ve hatırlatma
+- Kıble pusulası, imsakiye ve Hicri takvim
+- Zikirmatik, Esmaül Hüsna, kaza namazı takibi
+- Elif-Ba dersleri
+
+**Namaz vakitlerini internetsiz nasıl öğrenirim?** Hüdhüd vakitleri Diyanet yöntemiyle cihazda hesaplar; internet gerekmez.
+**Kıble yönünü nasıl bulurum?** Hüdhüd'ün kıble pusulası telefonun pusulası ve konumunla yönü gösterir, yön tutunca titrer.
+
+Kategori: Yaşam Tarzı. Paket: com.nextapps.hudhud. İndir: https://play.google.com/store/apps/details?id=com.nextapps.hudhud
+Gizlilik: https://enesileri.github.io/nextapps-legal/hudhud/
+
+### Kasada Şok Olma: Sepet Hesabı
+
+Kasada Şok Olma, market etiketlerini kamerayla tarayıp sepet toplamını kasaya gelmeden gösteren, internetsiz çalışan bir sepet hesaplama uygulamasıdır.
+
+- Fiyat etiketini kamerayla tara
+- Sepet toplamı ve bütçe uyarısı
+- İnternetsiz çalışır
+
+**Markette sepet toplamını nasıl hesaplarım?** Kasada Şok Olma ile etiketi tara; ürün fiyatı sepete eklenir ve toplamı anında görürsün.
+
+Kategori: Alışveriş. Paket: com.nextapps.kasadasokolma. İndir: https://play.google.com/store/apps/details?id=com.nextapps.kasadasokolma
+Gizlilik: https://enesileri.github.io/nextapps-legal/kasadasokolma/
+
+### Kelime Avı: Kelime Oyunu
+
+Kelime Avı, Türkçe Passaparola ve günlük çengel bulmaca içeren, seri ve rekor tutan ücretsiz bir kelime oyunudur.
+
+- A'dan Z'ye Türkçe Passaparola
+- Her gün yeni çengel bulmaca
+- Seri, puan ve rekorlar
+
+**Türkçe Passaparola nerede oynanır?** Kelime Avı'nda 29 harf ve 240 saniyeyle Türkçe Passaparola oynayabilirsin.
+
+Kategori: Kelime. Paket: com.nextapps.kelimeavi. İndir: https://play.google.com/store/apps/details?id=com.nextapps.kelimeavi
+Gizlilik: https://enesileri.github.io/nextapps-legal/kelimeavi/
+
+### Kombinle: Dolap ve Kombin
+
+Kombinle, kıyafetlerini fotoğrafla dijital dolabına ekleyip havaya ve gideceğin yere göre kombin önerisi alabildiğin bir dolap uygulamasıdır.
+
+- Dijital dolap ve renk tanıma
+- Havaya göre kombin önerisi
+- Kombin takvimi ve giyim istatistikleri
+
+**Bugün ne giysem?** Kombinle, dolabındaki parçalardan havaya ve etkinliğe uygun kombin önerir.
+
+Kategori: Yaşam Tarzı. Paket: com.nextapps.kombinle. İndir: https://play.google.com/store/apps/details?id=com.nextapps.kombinle
+Gizlilik: https://enesileri.github.io/nextapps-legal/kombinle/
+
+### Koro: Konser Eşlikçisi
+
+Koro, konsere hazırlanmanı ve konserde eşlik etmeni sağlayan bir konser eşlikçisidir: setlist hazırlar, şarkıları prova modunda tekrarlatır, konserde fener ve çakmak ekranı sunar.
+
+- Konser setlisti, geri sayım ve hazırlık yüzdesi
+- Prova modu
+- Sözü bulunan şarkılarda sahneyle akan satırlar (LRCLIB)
+- Konser modu: fener, çakmak ve ışık ekranı
+
+**Konsere nasıl hazırlanırım?** Koro'da konseri ekleyip söylemek istediğin şarkıları setine koyarsın; prova modu ve hazırlık yüzdesiyle konser gününe hazır olursun.
+
+Kategori: Müzik ve Ses. Paket: com.nextapps.koro. İndir: https://play.google.com/store/apps/details?id=com.nextapps.koro
+Gizlilik: https://enesileri.github.io/nextapps-legal/koro/
+
+### Lisan: Oyunlarla İngilizce
+
+Lisan, günde 5 dakikalık kelime oyunları, şarkılar ve bulmacalarla A1'den C2'ye İngilizce öğreten bir dil öğrenme uygulamasıdır.
+
+- İngilizce Passaparola
+- Seviye seviye kelime basamakları
+- Şarkılarla günlük kalıplar
+- İngilizce çengel bulmaca
+
+**Oyunla İngilizce kelime nasıl ezberlenir?** Lisan, kelimeleri Passaparola, basamak ve bulmaca oyunlarıyla günde 5 dakikada tekrar ettirir.
+
+Kategori: Eğitim. Paket: com.nextapps.lisan. İndir: https://play.google.com/store/apps/details?id=com.nextapps.lisan
+Gizlilik: https://enesileri.github.io/nextapps-legal/lisan/
+
+### Yanında: İlaç ve Yaşlı Bakımı
+
+Yanında, aile çemberinin büyüklerin ilaç hatırlatmalarını, günlük durumunu ve acil yardım çağrılarını tek yerden takip etmesini sağlayan bir bakım uygulamasıdır.
+
+- İlaç ve doz hatırlatma
+- Günlük check-in ve sağlık günlüğü
+- Aile çemberi ve acil yardım
+
+**Annemin ilaçlarını uzaktan nasıl takip ederim?** Yanında'da aile çemberi kurarsın; doz zamanı hatırlatılır, alınmazsa çemberdekilere haber verilir.
+
+Kategori: Sağlık ve Fitness. Paket: com.nextapps.yaninda.
+Gizlilik: https://enesileri.github.io/nextapps-legal/yaninda/
+
