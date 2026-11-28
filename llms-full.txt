@@ -15,12 +15,15 @@ Kumbara, banka kartı harcamalarını banka bildirimlerinden otomatik kaydeden v
 - Kategori limitleri, haftalık grafik ve kategori dağılımı
 - Öğrenci, aile ya da tek kişi için kurulum
 - Hesap gerekmez, veriler telefonda kalır
+- Sabit işlemler, arama ve CSV dışa aktarma
+- Hesapsız JSON yedek, reklamsız seçenek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Harcamalarımı otomatik nasıl takip ederim?** Kumbara'ya bildirim erişimi verdiğinde banka uygulamanın kart harcaması bildiriminden tutar ve işyeri otomatik kaydedilir; akşam bir bildirimle onaylarsın.
 **Kumbara şifremi ya da tek kullanımlık kodumu okur mu?** Hayır. Şifre ve tek kullanımlık kod içeren bildirimler yok sayılır, diğer uygulamaların bildirimleri işlenmez.
 **Verilerim nerede saklanıyor?** Tüm kayıtlar yalnızca telefonunda saklanır, sunucuya gönderilmez.
 
-Kategori: Finans. Paket: com.nextapps.kumbara.
+Kategori: Finans. Paket: com.nextapps.kumbara. İndir: https://play.google.com/store/apps/details?id=com.nextapps.kumbara
 Gizlilik: https://enesileri.github.io/nextapps-legal/kumbara/
 
 ### Piyasa: Altın, Döviz, Borsa
@@ -32,12 +35,15 @@ Piyasa; gram altın, çeyrek altın, dolar, euro, Borsa İstanbul ve kripto para
 - BIST 100, BIST 30 ve hisseler; Bitcoin ve büyük kripto paralar
 - Kâr/zarar gösteren portföy ve fiyat alarmı
 - Gün, hafta, ay, yıl grafikleri
+- Favori sıralama, çevirici geçmişi, kredi/mevduat hesaplayıcı
+- Günlük hatırlatma, hesapsız yedek, reklamsız seçenek
+- Türkçe ve İngilizce
 
 **Gram altın fiyatını nereden takip edebilirim?** Piyasa uygulamasının Altın sekmesi gram, çeyrek ve diğer altınların alış, satış ve günlük değişimini 60 saniyede bir yeniler.
 **Elimdeki altının ve dövizin değerini nasıl hesaplarım?** Portföy sekmesine miktar ve alış maliyetini gir; toplam değer ve kâr/zarar anlık hesaplanır.
 **Fiyatlar yatırım tavsiyesi mi?** Hayır. Fiyatlar herkese açık kaynaklardan gelir, gecikmeli olabilir ve yatırım tavsiyesi değildir.
 
-Kategori: Finans. Paket: com.nextapps.piyasa.
+Kategori: Finans. Paket: com.nextapps.piyasa. İndir: https://play.google.com/store/apps/details?id=com.nextapps.piyasa
 Gizlilik: https://enesileri.github.io/nextapps-legal/piyasa/
 
 ### Pikap: DJ Stüdyosu ve Akademi
@@ -49,12 +55,15 @@ Pikap; iki deck'li DJ stüdyosu, tempo ve anahtar uyumunu ayarlayan Akıllı Mix
 - Sesim: 3 ses kaydıyla kendi sesinle cover ve kendi yazdığın şarkı
 - AI ile şarkı sözü düzeltme
 - DJ Akademisi: 8 ünite, 40 ders
+- Deck başına filtre efekti (FX)
+- Akademi ilerlemesini paylaşma ve yedekleme; Akademi 8 dilde
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Telefonda DJ olmayı nasıl öğrenirim?** Pikap'ın Akademi bölümü beatmatching, EQ, geçiş teknikleri ve harmonik mix konularını 40 kısa ders ve stüdyo görevleriyle öğretir.
 **Bir şarkıyı kendi sesimle nasıl söyletebilirim?** Sesim sekmesinde 3 kısa ses kaydı alırsın; yapay zekâ sana özel ses modeli hazırlar ve seçtiğin şarkıyı senin sesinle yeniden söyler. İlk 3 iş ücretsizdir.
 **Kendi şarkımı yazıp kendi sesimle söyletebilir miyim?** Evet. Sözleri yaz, istersen AI ile düzelt, tarzı seç; Pikap müziği üretip senin sesinle söyletir.
 
-Kategori: Müzik ve Ses. Paket: com.nextapps.pikap.
+Kategori: Müzik ve Ses. Paket: com.nextapps.pikap. İndir: https://play.google.com/store/apps/details?id=com.nextapps.pikap
 Gizlilik: https://enesileri.github.io/nextapps-legal/pikap/
 
 ### Mutlu Gün: Düğün Planlayıcı
@@ -65,11 +74,14 @@ Mutlu Gün, düğün hazırlığını tek yerde toplayan ücretsiz bir düğün 
 - Bütçe: planlanan, anlaşılan ve ödenen tutarlar
 - Davetli listesi, LCV ve masa planı
 - Hesap yok, veriler cihazda
+- Davetli notu (diyet / +1), CSV dışa aktarma
+- Hesapsız JSON yedek, reklamsız seçenek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Düğün hazırlığına nereden başlanır?** Tarihi ve bütçeyi gir; Mutlu Gün zamanı gelince hatırlatan bir yapılacaklar listesi ve önerilen bütçe dağılımı hazırlar.
 **Düğün bütçesi nasıl takip edilir?** Her kalem için planlanan, anlaşılan ve ödenen tutarı gir; Mutlu Gün kalan ödemeleri ve bütçe aşımını gösterir.
 
-Kategori: Etkinlikler. Paket: com.nextapps.mutlugun.
+Kategori: Etkinlikler. Paket: com.nextapps.mutlugun. İndir: https://play.google.com/store/apps/details?id=com.nextapps.mutlugun
 Gizlilik: https://enesileri.github.io/nextapps-legal/mutlugun/
 
 ### Netlik: Soru Takibi ve Plan
@@ -80,11 +92,14 @@ Netlik; TYT, AYT, LGS ve KPSS'ye hazırlanan öğrenciler için soru takibi, den
 - Deneme net hesaplama ve gelişim grafiği
 - Fotoğraflı yanlış soru defteri, aralıklı tekrar
 - Odak zamanlayıcı, hesap gerektirmez
+- Puan tahmini ve konu takip listesi
+- Günlük hatırlatma, hesapsız yedek, reklamsız seçenek
+- Türkçe ve İngilizce
 
 **TYT neti nasıl hesaplanır?** Her dersin doğru sayısından yanlış sayısının dörtte biri çıkarılır; LGS'de üç yanlış bir doğruyu götürür. Netlik bunu otomatik hesaplar.
 **Hangi dersten kaç soru çözmeliyim?** Netlik son 30 gündeki başarı oranına, deneme netlerine ve az çalıştığın derslere bakarak günlük soru dağılımı önerir.
 
-Kategori: Eğitim. Paket: com.nextapps.netlik.
+Kategori: Eğitim. Paket: com.nextapps.netlik. İndir: https://play.google.com/store/apps/details?id=com.nextapps.netlik
 Gizlilik: https://enesileri.github.io/nextapps-legal/netlik/
 
 ### Karekod: QR ve Barkod Okuyucu
@@ -95,11 +110,14 @@ Karekod, QR kodları ve barkodları cihaz üzerinde internetsiz okuyan, Wi-Fi, k
 - Wi-Fi şifresi, kişi, bağlantı, SMS için akıllı eylemler
 - QR oluşturucu ve görsel paylaşma
 - Geçmiş yalnızca cihazda
+- Türe göre süzme ve CSV dışa aktarma
+- Geçmiş yedeği, reklamsız seçenek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Wi-Fi QR kodu nasıl okunur?** Karekod ile kodu okut; ağ adı ve şifre görünür, şifreyi tek dokunuşla kopyalayabilirsin.
 **Galerideki bir QR kod okunabilir mi?** Evet, tarama ekranındaki Galeriden düğmesiyle ekran görüntüsündeki kodu okutabilirsin.
 
-Kategori: Araçlar. Paket: com.nextapps.karekod.
+Kategori: Araçlar. Paket: com.nextapps.karekod. İndir: https://play.google.com/store/apps/details?id=com.nextapps.karekod
 Gizlilik: https://enesileri.github.io/nextapps-legal/karekod/
 
 ### Zihin: Beyin Antrenmanı
@@ -110,6 +128,9 @@ Zihin; hafıza, dikkat, hesaplama, hız ve odak becerilerini beş kısa oyunla �
 - Günlük beyin puanı ve 7 günlük grafik
 - Beceri profili ve antrenman serisi
 - İnternetsiz, hesap gerektirmez
+- İstatistikler: 30 günlük grafik ve kişisel rekorlar
+- Günlük hatırlatma, puan paylaşma, JSON yedek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Beyin antrenmanı her gün kaç dakika yapılmalı?** Günde 5 dakika yeterli: Zihin'de beş oyunun her biri yaklaşık bir dakika sürer ve günde 3 oyun seriyi korur.
 **Stroop testi nedir?** Renk adlarının farklı renkte yazıldığı bir dikkat testidir; Zihin'deki Renk Tuzağı oyununda kelimeyi değil yazının rengini seçersin.
@@ -125,11 +146,14 @@ Yörünge, ekrana dokunarak topu iç ve dış yörünge arasında geçirdiğin, 
 - Her seviyede daha hızlı top ve dönen engeller
 - Hızlı bitirene 3 yıldız
 - İnternetsiz, hesap gerektirmez
+- Günün meydan okuması ve seri
+- İstatistikler, skor paylaşma, reklamsız seçenek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Yörünge nasıl oynanır?** Top merkezin etrafında döner; ekrana dokununca diğer yörüngeye geçer. Engellere çarpmadan tüm kristalleri topla.
 **İnternetsiz oynanır mı?** Evet, Yörünge internet olmadan oynanır.
 
-Kategori: Arcade. Paket: com.nextapps.yorunge.
+Kategori: Arcade. Paket: com.nextapps.yorunge. İndir: https://play.google.com/store/apps/details?id=com.nextapps.yorunge
 Gizlilik: https://enesileri.github.io/nextapps-legal/yorunge/
 
 ### Dolu Dolu: Doldurma Oyunu
@@ -140,11 +164,14 @@ Dolu Dolu, banttan gelen bardakları basılı tutarak doldurup sarı iki çizgin
 - Değişen bardak boyları ve hızlanan bant
 - Tam ortaya doldurana daha çok yıldız
 - İnternetsiz, hesap gerektirmez
+- Günün meydan okuması ve seri
+- İstatistikler, sonuç paylaşma, reklamsız seçenek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Dolu Dolu nasıl oynanır?** Bardak musluğun altına gelince ekrana basılı tut; sıvı sarı iki çizginin arasına gelince parmağını kaldır. Taşırırsan can gider.
 **İnternetsiz oynanır mı?** Evet, Dolu Dolu internet olmadan oynanır.
 
-Kategori: Gündelik. Paket: com.nextapps.doludolu.
+Kategori: Gündelik. Paket: com.nextapps.doludolu. İndir: https://play.google.com/store/apps/details?id=com.nextapps.doludolu
 Gizlilik: https://enesileri.github.io/nextapps-legal/doludolu/
 
 ### Bilye Rayı: Renk Sıralama
@@ -155,11 +182,14 @@ Bilye Rayı, tüplerdeki bilyeleri dönen bir raya bırakıp her rengi kendi kut
 - Az hamleyle 3 yıldız
 - Renk körlüğüne uygun semboller
 - Tek elle ve internetsiz oynanır
+- Günün meydan okuması ve seri
+- İstatistikler, sonuç paylaşma, reklamsız seçenek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Bilye Rayı nasıl oynanır?** Bir tüpe dokun; üstteki aynı renk bilyeler raya çıkar ve kendi rengindeki kutuya düşer. Ray dolmadan tüm kutuları doldur.
 **İnternetsiz oynanır mı?** Evet, Bilye Rayı internet olmadan oynanır.
 
-Kategori: Bulmaca. Paket: com.nextapps.bilyerayi.
+Kategori: Bulmaca. Paket: com.nextapps.bilyerayi. İndir: https://play.google.com/store/apps/details?id=com.nextapps.bilyerayi
 Gizlilik: https://enesileri.github.io/nextapps-legal/bilyerayi/
 
 ### 66 Günde: Alışkanlık Koçu
@@ -170,6 +200,9 @@ Gizlilik: https://enesileri.github.io/nextapps-legal/bilyerayi/
 - Aralıklı tekrar ve 9 alıştırma türü
 - Seri ve ilerleme takibi
 - Hesap yok, veriler cihazda
+- İstatistikler ve 66 günlük takvim
+- Hesapsız JSON yedek, reklamsız seçenek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Yeni bir alışkanlık edinmek ne kadar sürer?** Araştırmalar ortalama 66 gün gösteriyor; 66 Günde bu süreyi günlük kısa adımlara böler.
 
@@ -185,6 +218,9 @@ Hüdhüd; Diyanet yöntemiyle namaz vakitleri, ezan bildirimi, kıble pusulası,
 - Kıble pusulası, imsakiye ve Hicri takvim
 - Zikirmatik, Esmaül Hüsna, kaza namazı takibi
 - Elif-Ba dersleri
+- Günlük ders hatırlatması
+- Müfredat ve Esmâ anlamları 8 dilde
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Namaz vakitlerini internetsiz nasıl öğrenirim?** Hüdhüd vakitleri Diyanet yöntemiyle cihazda hesaplar; internet gerekmez.
 **Kıble yönünü nasıl bulurum?** Hüdhüd'ün kıble pusulası telefonun pusulası ve konumunla yönü gösterir, yön tutunca titrer.
@@ -199,6 +235,9 @@ Kasada Şok Olma, market etiketlerini kamerayla tarayıp sepet toplamını kasay
 - Fiyat etiketini kamerayla tara
 - Sepet toplamı ve bütçe uyarısı
 - İnternetsiz çalışır
+- Bütçe sınırı uyarısı, alışveriş listesi, aylık harcama grafiği
+- Hesapsız yedek, reklamsız seçenek
+- Türkçe ve İngilizce
 
 **Markette sepet toplamını nasıl hesaplarım?** Kasada Şok Olma ile etiketi tara; ürün fiyatı sepete eklenir ve toplamı anında görürsün.
 
@@ -212,6 +251,9 @@ Kelime Avı, Türkçe Passaparola ve günlük çengel bulmaca içeren, seri ve r
 - A'dan Z'ye Türkçe Passaparola
 - Her gün yeni çengel bulmaca
 - Seri, puan ve rekorlar
+- Kaçırılan kelimeler için aralıklı tekrar
+- Günlük hatırlatma, hesapsız yedek, reklamsız seçenek
+- Türkçe
 
 **Türkçe Passaparola nerede oynanır?** Kelime Avı'nda 29 harf ve 240 saniyeyle Türkçe Passaparola oynayabilirsin.
 
@@ -225,6 +267,9 @@ Kombinle, kıyafetlerini fotoğrafla dijital dolabına ekleyip havaya ve gidece�
 - Dijital dolap ve renk tanıma
 - Havaya göre kombin önerisi
 - Kombin takvimi ve giyim istatistikleri
+- Dolapta metin araması, ileri tarihe kombin planlama
+- Bavul listesi, reklamsız seçenek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Bugün ne giysem?** Kombinle, dolabındaki parçalardan havaya ve etkinliğe uygun kombin önerir.
 
@@ -239,6 +284,9 @@ Koro, konsere hazırlanmanı ve konserde eşlik etmeni sağlayan bir konser eşl
 - Prova modu
 - Sözü bulunan şarkılarda sahneyle akan satırlar (LRCLIB)
 - Konser modu: fener, çakmak ve ışık ekranı
+- Konser karnem istatistikleri ve takvime ekleme
+- Hesapsız yedek, reklamsız seçenek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Konsere nasıl hazırlanırım?** Koro'da konseri ekleyip söylemek istediğin şarkıları setine koyarsın; prova modu ve hazırlık yüzdesiyle konser gününe hazır olursun.
 
@@ -253,6 +301,9 @@ Lisan, günde 5 dakikalık kelime oyunları, şarkılar ve bulmacalarla A1'den C
 - Seviye seviye kelime basamakları
 - Şarkılarla günlük kalıplar
 - İngilizce çengel bulmaca
+- Aralıklı tekrar (1-3-7-14-30 gün)
+- Günlük hatırlatma, hesapsız yedek, reklamsız seçenek
+- Türkçe
 
 **Oyunla İngilizce kelime nasıl ezberlenir?** Lisan, kelimeleri Passaparola, basamak ve bulmaca oyunlarıyla günde 5 dakikada tekrar ettirir.
 
@@ -266,6 +317,9 @@ Yanında, aile çemberinin büyüklerin ilaç hatırlatmalarını, günlük duru
 - İlaç ve doz hatırlatma
 - Günlük check-in ve sağlık günlüğü
 - Aile çemberi ve acil yardım
+- Genel ilaç uyum yüzdesi
+- Doktor için özet paylaşma
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
 **Annemin ilaçlarını uzaktan nasıl takip ederim?** Yanında'da aile çemberi kurarsın; doz zamanı hatırlatılır, alınmazsa çemberdekilere haber verilir.
 
