@@ -310,9 +310,9 @@ Lisan, günde 5 dakikalık kelime oyunları, şarkılar ve bulmacalarla A1'den C
 Kategori: Eğitim. Paket: com.nextapps.lisan. İndir: https://play.google.com/store/apps/details?id=com.nextapps.lisan
 Gizlilik: https://enesileri.github.io/nextapps-legal/lisan/
 
-### Yanında: İlaç ve Yaşlı Bakımı
+### Yanındayım: İlaç ve Bakım
 
-Yanında, aile çemberinin büyüklerin ilaç hatırlatmalarını, günlük durumunu ve acil yardım çağrılarını tek yerden takip etmesini sağlayan bir bakım uygulamasıdır.
+Yanındayım, aile çemberinin büyüklerin ilaç hatırlatmalarını, günlük durumunu ve acil yardım çağrılarını tek yerden takip etmesini sağlayan bir bakım uygulamasıdır.
 
 - İlaç ve doz hatırlatma
 - Günlük check-in ve sağlık günlüğü
@@ -321,8 +321,8 @@ Yanında, aile çemberinin büyüklerin ilaç hatırlatmalarını, günlük duru
 - Doktor için özet paylaşma
 - 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
 
-**Annemin ilaçlarını uzaktan nasıl takip ederim?** Yanında'da aile çemberi kurarsın; doz zamanı hatırlatılır, alınmazsa çemberdekilere haber verilir.
+**Annemin ilaçlarını uzaktan nasıl takip ederim?** Yanındayım'da aile çemberi kurarsın; doz zamanı hatırlatılır, alınmazsa çemberdekilere haber verilir.
 
-Kategori: Sağlık ve Fitness. Paket: com.nextapps.yaninda.
-Gizlilik: https://enesileri.github.io/nextapps-legal/yaninda/
+Kategori: Sağlık ve Fitness. Paket: com.nextapps.yanindayim.
+Gizlilik: https://enesileri.github.io/nextapps-legal/yanindayim/
 
