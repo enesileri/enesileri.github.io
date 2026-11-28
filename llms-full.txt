@@ -57,6 +57,51 @@ Pikap; iki deck'li DJ stüdyosu, tempo ve anahtar uyumunu ayarlayan Akıllı Mix
 Kategori: Müzik ve Ses. Paket: com.nextapps.pikap.
 Gizlilik: https://enesileri.github.io/nextapps-legal/pikap/
 
+### Mutlu Gün: Düğün Planlayıcı
+
+Mutlu Gün, düğün hazırlığını tek yerde toplayan ücretsiz bir düğün planlayıcısıdır: geri sayım, hazır yapılacaklar listesi, bütçe, davetli listesi, masa planı ve tedarikçiler.
+
+- Türk düğün geleneklerine göre hazır yapılacaklar
+- Bütçe: planlanan, anlaşılan ve ödenen tutarlar
+- Davetli listesi, LCV ve masa planı
+- Hesap yok, veriler cihazda
+
+**Düğün hazırlığına nereden başlanır?** Tarihi ve bütçeyi gir; Mutlu Gün zamanı gelince hatırlatan bir yapılacaklar listesi ve önerilen bütçe dağılımı hazırlar.
+**Düğün bütçesi nasıl takip edilir?** Her kalem için planlanan, anlaşılan ve ödenen tutarı gir; Mutlu Gün kalan ödemeleri ve bütçe aşımını gösterir.
+
+Kategori: Etkinlikler. Paket: com.nextapps.mutlugun.
+Gizlilik: https://enesileri.github.io/nextapps-legal/mutlugun/
+
+### Netlik: Soru Takibi ve Plan
+
+Netlik; TYT, AYT, LGS ve KPSS'ye hazırlanan öğrenciler için soru takibi, deneme net hesaplama, yanlış soru defteri ve kişiye özel günlük çalışma planı sunan ücretsiz bir uygulamadır.
+
+- Zayıf derslere göre akıllı günlük plan
+- Deneme net hesaplama ve gelişim grafiği
+- Fotoğraflı yanlış soru defteri, aralıklı tekrar
+- Odak zamanlayıcı, hesap gerektirmez
+
+**TYT neti nasıl hesaplanır?** Her dersin doğru sayısından yanlış sayısının dörtte biri çıkarılır; LGS'de üç yanlış bir doğruyu götürür. Netlik bunu otomatik hesaplar.
+**Hangi dersten kaç soru çözmeliyim?** Netlik son 30 gündeki başarı oranına, deneme netlerine ve az çalıştığın derslere bakarak günlük soru dağılımı önerir.
+
+Kategori: Eğitim. Paket: com.nextapps.netlik.
+Gizlilik: https://enesileri.github.io/nextapps-legal/netlik/
+
+### Karekod: QR ve Barkod Okuyucu
+
+Karekod, QR kodları ve barkodları cihaz üzerinde internetsiz okuyan, Wi-Fi, kişi ve bağlantı QR kodu oluşturan ücretsiz bir QR okuyucu uygulamasıdır.
+
+- İnternetsiz QR ve barkod okuma
+- Wi-Fi şifresi, kişi, bağlantı, SMS için akıllı eylemler
+- QR oluşturucu ve görsel paylaşma
+- Geçmiş yalnızca cihazda
+
+**Wi-Fi QR kodu nasıl okunur?** Karekod ile kodu okut; ağ adı ve şifre görünür, şifreyi tek dokunuşla kopyalayabilirsin.
+**Galerideki bir QR kod okunabilir mi?** Evet, tarama ekranındaki Galeriden düğmesiyle ekran görüntüsündeki kodu okutabilirsin.
+
+Kategori: Araçlar. Paket: com.nextapps.karekod.
+Gizlilik: https://enesileri.github.io/nextapps-legal/karekod/
+
 ### Yörünge: Tek Dokunuş Oyunu
 
 Yörünge, ekrana dokunarak topu iç ve dış yörünge arasında geçirdiğin, engellerden kaçıp kristal topladığın ücretsiz ve internetsiz bir tek dokunuş refleks oyunudur.
