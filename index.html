@@ -6,7 +6,7 @@
 <title>NextApps — Bir sonraki adım</title>
 <meta name="description" content="NextApps; günlük hayatı kolaylaştıran küçük, odaklı ve gizliliğe saygılı mobil uygulamalar geliştirir. Kombinle, Kasada Şok Olma, Kelime Avı, Lisan, Koro, Hüdhüd, 66 Günde ve Yanında.">
 <meta property="og:title" content="NextApps — Bir sonraki adım">
-<meta property="og:description" content="Küçük, odaklı, gizliliğe saygılı mobil uygulamalar. Sekiz uygulama, tek vizyon.">
+<meta property="og:description" content="Küçük, odaklı, gizliliğe saygılı mobil uygulamalar. On sekiz uygulama, tek vizyon.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://enesileri.github.io/">
 <meta property="og:image" content="https://enesileri.github.io/assets/og.png">
@@ -206,7 +206,7 @@ footer{border-top:1px solid var(--line);padding:46px 0 60px;color:var(--slate);f
   <div class="glow a"></div><div class="glow b"></div><div class="dots"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="pill rv"><i></i><span data-i="pill">Sekiz uygulama, tek vizyon</span></span>
+      <span class="pill rv"><i></i><span data-i="pill">On sekiz uygulama, tek vizyon</span></span>
       <h1 class="rv d1"><span data-i="h1a">Bir sonraki</span><br><span class="grad" data-i="h1b">adım.</span></h1>
       <p class="lead rv d2" data-i="lead">NextApps; günlük hayatı sadeleştiren küçük, odaklı ve gizliliğe saygılı mobil uygulamalar geliştirir. Her biri tek bir şeyi iyi yapar ve seni bir sonraki adıma taşır.</p>
       <div class="cta rv d3">
@@ -214,7 +214,7 @@ footer{border-top:1px solid var(--line);padding:46px 0 60px;color:var(--slate);f
         <a class="btn ghost" href="#vizyon" data-i="cta2">Vizyonumuz</a>
       </div>
       <div class="hero-meta rv d3">
-        <div><b>8</b><span data-i="m1">uygulama</span></div>
+        <div><b>18</b><span data-i="m1">uygulama</span></div>
         <div><b>TR · EN</b><span data-i="m2">dil desteği</span></div>
         <div><b>Android</b><span data-i="m3">Google Play</span></div>
       </div>
@@ -248,7 +248,7 @@ footer{border-top:1px solid var(--line);padding:46px 0 60px;color:var(--slate);f
 <section class="pad show" id="uygulamalar">
   <div class="wrap">
     <div class="eyebrow rv" data-i="a_eye">Uygulamalar</div>
-    <h2 class="rv d1" data-i="a_h">Sekiz uygulama. Her biri bir sonraki adım.</h2>
+    <h2 class="rv d1" data-i="a_h">On sekiz uygulama. Her biri bir sonraki adım.</h2>
     <p class="sub rv d2" data-i="a_sub">Alışverişten dile, müzikten ibadete, alışkanlıktan aile bakımına. Birini seç ve içine bak.</p>
     <div class="tabs" id="tabs" role="tablist"></div>
     <div class="panel" id="panel" aria-live="polite"></div>
@@ -309,30 +309,70 @@ const APPS=[
   cat:{tr:'Eğitim',en:'Education'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
   tag:{tr:'Tek hedef, her gün birkaç dakika: 66 günde öğren, uygula, alışkanlık yap.',en:'One goal, a few minutes a day: learn, apply and automate in 66 days.'},
   f:{tr:['66 günlük, üç fazlı program: Öğren, Uygula, Otomatikleştir','Aralıklı tekrar ve her gün bir gerçek dünya görevi','Esnek seri ve seçtiğin saatte hatırlatıcı'],en:['A 66-day, three-phase plan: Learn, Apply, Automate','Spaced repetition and a daily real-world task','Forgiving streaks and a reminder at your chosen time']}},
+ {id:'kumbara',legal:'kumbara',name:'Kumbara: Harcama Takibi',c:'#22C55E',
+  cat:{tr:'Finans',en:'Finance'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
+  tag:{tr:'Kart harcamaların banka bildiriminden otomatik kaydolur; akşam tek dokunuşla onayla.',en:'Card spending is logged from bank notifications; confirm it with one tap each evening.'},
+  f:{tr:['Banka bildirimlerinden otomatik harcama kaydı','Hane bütçesi ve kategoriler','Veriler yalnızca cihazında'],en:['Automatic expense logging from bank notifications','Household budget and categories','Your data stays on your device']}},
+ {id:'piyasa',legal:'piyasa',name:'Piyasa: Altın, Döviz, Borsa',c:'#F59E0B',
+  cat:{tr:'Finans',en:'Finance'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
+  tag:{tr:'Altın, döviz ve borsa fiyatlarını tek ekranda, favorilerinle takip et.',en:'Follow gold, currency and stock prices on one screen with your favourites.'},
+  f:{tr:['Gram, çeyrek, cumhuriyet altını','Döviz ve BIST hisseleri','Favori listesi ve hızlı bakış'],en:['Gold prices by gram and coin','Currencies and BIST stocks','Favourites list at a glance']}},
+ {id:'pikap',legal:'pikap',name:'Pikap: DJ Stüdyosu ve Akademi',c:'#EC4899',
+  cat:{tr:'Müzik ve Ses',en:'Music & Audio'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
+  tag:{tr:'Telefonunda iki desteli DJ stüdyosu: miksle, otomatik geçiş yap, DJ’liği öğren.',en:'A two-deck DJ studio on your phone: mix, auto-transition and learn to DJ.'},
+  f:{tr:['İki deste, ekolayzır ve efektler','Otomatik mix ve geçişler','DJ akademisi dersleri'],en:['Two decks, EQ and effects','Automix and transitions','DJ academy lessons']}},
+ {id:'bilyerayi',legal:'bilyerayi',name:'Bilye Rayı: Renk Sıralama',c:'#3B82F6',
+  cat:{tr:'Bulmaca',en:'Puzzle'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
+  tag:{tr:'Bilyeleri dönen raya bırak, her rengi kendi kutusuna sırala.',en:'Drop marbles onto the moving rail and sort each colour into its box.'},
+  f:{tr:['Sınırsız seviye, artan zorluk','Az hamleyle 3 yıldız','İnternetsiz oynanır'],en:['Endless levels, rising difficulty','Three stars for fewer moves','Plays offline']}},
+ {id:'yorunge',legal:'yorunge',name:'Yörünge: Tek Dokunuş Oyunu',c:'#8B5CF6',
+  cat:{tr:'Arcade',en:'Arcade'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
+  tag:{tr:'Dokun, yörünge değiştir, engellerden kaç ve kristalleri topla.',en:'Tap to switch orbits, dodge obstacles and collect crystals.'},
+  f:{tr:['Tek parmakla oynanır','Her seviyede daha hızlı','İnternetsiz oynanır'],en:['One-finger play','Faster every level','Plays offline']}},
+ {id:'doludolu',legal:'doludolu',name:'Dolu Dolu: Doldurma Oyunu',c:'#06B6D4',
+  cat:{tr:'Gündelik',en:'Casual'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
+  tag:{tr:'Basılı tut, bardağı doldur, tam çizgide bırak.',en:'Hold to pour, fill the glass and release right on the line.'},
+  f:{tr:['Basılı tut, doldur, bırak','Hızlanan bant, değişen bardaklar','İnternetsiz oynanır'],en:['Hold, pour, release','A faster belt and new glasses','Plays offline']}},
+ {id:'mutlugun',legal:'mutlugun',name:'Mutlu Gün: Düğün Planlayıcı',c:'#F43F5E',
+  cat:{tr:'Etkinlikler',en:'Events'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
+  tag:{tr:'Düğün hazırlığı tek yerde: yapılacaklar, bütçe, davetliler ve tedarikçiler.',en:'Your wedding prep in one place: tasks, budget, guests and vendors.'},
+  f:{tr:['Tarihine göre yapılacaklar listesi','Bütçe dağılımı ve ödeme takibi','Davetli listesi ve masa düzeni'],en:['A checklist timed to your date','Budget split and payment tracking','Guest list and seating']}},
+ {id:'netlik',legal:'netlik',name:'Netlik: Soru Takibi ve Plan',c:'#4F7CFF',
+  cat:{tr:'Eğitim',en:'Education'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
+  tag:{tr:'TYT, AYT, LGS, KPSS: soru takibi, deneme netleri ve sana özel günlük plan.',en:'TYT, AYT, LGS, KPSS: question tracking, mock exam scores and a daily plan.'},
+  f:{tr:['Zayıf derslere göre günlük plan','Deneme net grafiği','Fotoğraflı yanlış soru defteri'],en:['A daily plan built around weak subjects','Mock exam score charts','Photo notebook for wrong answers']}},
+ {id:'karekod',legal:'karekod',name:'Karekod: QR ve Barkod Okuyucu',c:'#2EC4A0',
+  cat:{tr:'Araçlar',en:'Tools'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
+  tag:{tr:'QR ve barkodları internetsiz oku; Wi-Fi, kişi ve bağlantı QR’ı oluştur.',en:'Scan QR codes and barcodes offline; create Wi-Fi, contact and link QR codes.'},
+  f:{tr:['İnternetsiz okuma, galeriden okutma','Wi-Fi, kişi, SMS için akıllı eylemler','QR oluşturucu'],en:['Offline scanning, from gallery too','Smart actions for Wi-Fi, contacts, SMS','QR code generator']}},
+ {id:'zihin',legal:'zihin',name:'Zihin: Beyin Antrenmanı',c:'#2EE6C5',
+  cat:{tr:'Bulmaca',en:'Puzzle'},st:{tr:'Yakında Google Play’de',en:'Coming soon to Google Play'},
+  tag:{tr:'Günde 5 dakika: hafıza, dikkat, hesap, hız ve odak için beş kısa oyun.',en:'Five minutes a day: five short games for memory, attention, maths, speed and focus.'},
+  f:{tr:['Günlük beyin puanı ve grafik','Beceri profili ve seri','İnternetsiz, hesap gerektirmez'],en:['Daily brain score and chart','Skill profile and streaks','Offline, no account needed']}},
  {id:'yaninda',legal:'yaninda',name:'Yanında',c:'#38BDF8',
   cat:{tr:'Sağlık ve Fitness',en:'Health & Fitness'},st:{tr:'Hazırlanıyor',en:'In the works'},
   tag:{tr:'İlaç hatırlatma, günlük haber, acil yardım: büyüklerinizin bakımı tek yerde.',en:'Medication reminders, daily check-ins, urgent help: caring for your loved ones in one place.'},
   f:{tr:['Büyükler için ilaç hatırlatma ve takibi','Aile çemberiyle paylaşılan günlük durum','Tek dokunuşla acil yardım çağrısı'],en:['Medication reminders and tracking for seniors','A daily status shared with the family circle','One-tap urgent help']}}
 ];
 const I18N={
- tr:{nav_vision:'Vizyon',nav_apps:'Uygulamalar',nav_contact:'İletişim',pill:'Sekiz uygulama, tek vizyon',h1a:'Bir sonraki',h1b:'adım.',
+ tr:{nav_vision:'Vizyon',nav_apps:'Uygulamalar',nav_contact:'İletişim',pill:'On sekiz uygulama, tek vizyon',h1a:'Bir sonraki',h1b:'adım.',
   lead:'NextApps; günlük hayatı sadeleştiren küçük, odaklı ve gizliliğe saygılı mobil uygulamalar geliştirir. Her biri tek bir şeyi iyi yapar ve seni bir sonraki adıma taşır.',
   cta1:'Uygulamaları keşfet',cta2:'Vizyonumuz',m1:'uygulama',m2:'dil desteği',m3:'Google Play',
   v_eye:'Next Steps vizyonu',v_h:'Büyük değişim, küçük adımlarla başlar.',v_sub:'Hayatı karmaşıklaştıran değil, hafifleten yazılımlara inanıyoruz. Bu yüzden her uygulamamızı aynı üç ilkeyle tasarlıyoruz.',
   p1h:'Küçük ve odaklı',p1p:'Bir uygulama, bir sorun. Gereksiz ekran ve karmaşık menü yok; ne yapacağını ilk dakikada anlarsın.',
   p2h:'Gizlilik önce',p2p:'Verin mümkün olduğunca cihazında kalır. İzinleri yalnızca gerektiğinde ister, ne topladığımızı açıkça yazarız.',
   p3h:'Her gün bir adım',p3p:'Seriler, hatırlatıcılar ve küçük hedeflerle alışkanlığı büyük çabaya değil, düzenli bir adıma dönüştürürüz.',
-  a_eye:'Uygulamalar',a_h:'Sekiz uygulama. Her biri bir sonraki adım.',a_sub:'Alışverişten dile, müzikten ibadete, alışkanlıktan aile bakımına. Birini seç ve içine bak.',
+  a_eye:'Uygulamalar',a_h:'On sekiz uygulama. Her biri bir sonraki adım.',a_sub:'Alışverişten dile, müzikten ibadete, alışkanlıktan aile bakımına. Birini seç ve içine bak.',
   priv:'Gizlilik politikası',del:'Hesap silme',c_h:'Bir sonraki adımı birlikte atalım.',c_sub:'Geri bildirim, öneri ya da iş birliği için bize yaz. Her mesajı okuruz.',f_tag:'Bir sonraki adım.',
   legal:'Gizlilik ve yasal'},
- en:{nav_vision:'Vision',nav_apps:'Apps',nav_contact:'Contact',pill:'Eight apps, one vision',h1a:'The next',h1b:'step.',
+ en:{nav_vision:'Vision',nav_apps:'Apps',nav_contact:'Contact',pill:'Eighteen apps, one vision',h1a:'The next',h1b:'step.',
   lead:'NextApps builds small, focused, privacy-respecting mobile apps that simplify everyday life. Each does one thing well and carries you to the next step.',
   cta1:'Explore the apps',cta2:'Our vision',m1:'apps',m2:'languages',m3:'Google Play',
   v_eye:'The Next Steps vision',v_h:'Big change starts with small steps.',v_sub:'We believe in software that lightens life instead of complicating it. That is why every app we make follows the same three principles.',
   p1h:'Small and focused',p1p:'One app, one problem. No clutter, no maze of menus; you understand what it does within the first minute.',
   p2h:'Privacy first',p2p:'Your data stays on your device wherever possible. We ask for permissions only when needed and say plainly what we collect.',
   p3h:'One step a day',p3p:'With streaks, reminders and tiny goals, we turn habits from a heroic effort into a regular step.',
-  a_eye:'Apps',a_h:'Eight apps. Each one a next step.',a_sub:'From shopping to language, music to prayer, habits to family care. Pick one and look inside.',
+  a_eye:'Apps',a_h:'Eighteen apps. Each one a next step.',a_sub:'From shopping to language, music to prayer, habits to family care. Pick one and look inside.',
   priv:'Privacy policy',del:'Delete account',c_h:'Let’s take the next step together.',c_sub:'Feedback, ideas or collaboration — write to us. We read every message.',f_tag:'The next step.',
   legal:'Privacy & legal'}
 };

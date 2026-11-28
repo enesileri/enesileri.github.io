@@ -102,6 +102,21 @@ Karekod, QR kodları ve barkodları cihaz üzerinde internetsiz okuyan, Wi-Fi, k
 Kategori: Araçlar. Paket: com.nextapps.karekod.
 Gizlilik: https://enesileri.github.io/nextapps-legal/karekod/
 
+### Zihin: Beyin Antrenmanı
+
+Zihin; hafıza, dikkat, hesaplama, hız ve odak becerilerini beş kısa oyunla çalıştıran, günlük beyin puanını ve gelişimini gösteren ücretsiz bir beyin antrenmanı uygulamasıdır.
+
+- 5 kısa oyun: Hafıza Izgarası, Hızlı Hesap, Renk Tuzağı, Refleks, Sayı Avı
+- Günlük beyin puanı ve 7 günlük grafik
+- Beceri profili ve antrenman serisi
+- İnternetsiz, hesap gerektirmez
+
+**Beyin antrenmanı her gün kaç dakika yapılmalı?** Günde 5 dakika yeterli: Zihin'de beş oyunun her biri yaklaşık bir dakika sürer ve günde 3 oyun seriyi korur.
+**Stroop testi nedir?** Renk adlarının farklı renkte yazıldığı bir dikkat testidir; Zihin'deki Renk Tuzağı oyununda kelimeyi değil yazının rengini seçersin.
+
+Kategori: Bulmaca. Paket: com.nextapps.zihin.
+Gizlilik: https://enesileri.github.io/nextapps-legal/zihin/
+
 ### Yörünge: Tek Dokunuş Oyunu
 
 Yörünge, ekrana dokunarak topu iç ve dış yörünge arasında geçirdiğin, engellerden kaçıp kristal topladığın ücretsiz ve internetsiz bir tek dokunuş refleks oyunudur.
