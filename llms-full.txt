@@ -193,6 +193,24 @@ Damla Zinciri, ızgaradaki renkli damlalara dokunup büyüttüğün, patlayan da
 Kategori: Bulmaca. Paket: com.nextapps.damlazinciri.
 Gizlilik: https://enesileri.github.io/nextapps-legal/damlazinciri/
 
+### Taş Avı: Üçlü Eşleştirme
+
+Taş Avı, katmanlı bir taş yığınında aynı simgeden üç taşı bulup 7 yuvalı tepside eşleştirdiğin, internetsiz oynanan ücretsiz bir üçlü taş eşleştirme bulmaca oyunudur.
+
+- Her seviye çözülebilir biçimde üretilir
+- Meyve, deniz ve uzay temalarında özgün simgeler
+- Geri al, karıştır, 3'ü çıkar güçlendiricileri
+- İnternetsiz, hesap gerektirmez
+- Günün meydan okuması ve seri
+- İstatistikler, sonuç paylaşma, reklamsız seçenek
+- 8 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, Arapça
+
+**Taş Avı nasıl oynanır?** Üstü açık bir taşa dokun; taş tepsiye iner. Aynı simgeden 3 taş tepside buluşunca silinir. Tepsi dolmadan tüm taşları temizle.
+**Taş eşleştirme oyununda takılırsam ne yaparım?** Geri al ile son hamleyi geri alabilir, Karıştır ile simgeleri yeniden dağıtabilir ya da 3'ü çıkar ile tepsiyi boşaltabilirsin.
+
+Kategori: Bulmaca. Paket: com.nextapps.tasavi.
+Gizlilik: https://enesileri.github.io/nextapps-legal/tasavi/
+
 ### Bilye Rayı: Renk Sıralama
 
 Bilye Rayı, tüplerdeki bilyeleri dönen bir raya bırakıp her rengi kendi kutusuna sıraladığın, internetsiz oynanan ücretsiz bir renk sıralama bulmaca oyunudur.
