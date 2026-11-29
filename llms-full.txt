@@ -310,6 +310,22 @@ Lisan, günde 5 dakikalık kelime oyunları, şarkılar ve bulmacalarla A1'den C
 Kategori: Eğitim. Paket: com.nextapps.lisan. İndir: https://play.google.com/store/apps/details?id=com.nextapps.lisan
 Gizlilik: https://enesileri.github.io/nextapps-legal/lisan/
 
+### Apartımız: Aidat ve Yönetim
+
+Apartımız, binasını kendisi yöneten gönüllü yöneticiler ve sakinler için aidat takibi, herkese açık gider defteri, duyuru ve arıza talebi sunan ücretsiz bir apartman ve site yönetimi uygulamasıdır.
+
+- 5 dakikada bina kurulumu, davet kodu ve QR ile katılım
+- Toplu aidat, tahsilat kaydı ve borçlular listesi
+- Herkese açık gider defteri, aylık rapor, CSV
+- Duyurular, arıza talepleri, rehber
+- 8 dil
+
+**Apartman aidatı nasıl takip edilir?** Apartımız'da yönetici aidatı tek seferde tüm dairelere yazar ve tahsilatı kaydeder; her sakin kendi borcunu telefonundan görür.
+**Apartımız ödeme alıyor mu?** Hayır. Uygulama ödeme almaz ve komisyon kesmez; yalnızca yöneticinin girdiği tahsilat kaydını tutar.
+
+Kategori: İş. Paket: com.nextapps.apartimiz.
+Gizlilik: https://enesileri.github.io/nextapps-legal/apartimiz/
+
 ### Yanındayım: İlaç ve Bakım
 
 Yanındayım, aile çemberinin büyüklerin ilaç hatırlatmalarını, günlük durumunu ve acil yardım çağrılarını tek yerden takip etmesini sağlayan bir bakım uygulamasıdır.
