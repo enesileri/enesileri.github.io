@@ -135,7 +135,7 @@ Zihin; hafıza, dikkat, hesaplama, hız ve odak becerilerini beş kısa oyunla �
 **Beyin antrenmanı her gün kaç dakika yapılmalı?** Günde 5 dakika yeterli: Zihin'de beş oyunun her biri yaklaşık bir dakika sürer ve günde 3 oyun seriyi korur.
 **Stroop testi nedir?** Renk adlarının farklı renkte yazıldığı bir dikkat testidir; Zihin'deki Renk Tuzağı oyununda kelimeyi değil yazının rengini seçersin.
 
-Kategori: Bulmaca. Paket: com.nextapps.zihin.
+Kategori: Bulmaca. Paket: com.nextapps.zihin. İndir: https://play.google.com/store/apps/details?id=com.nextapps.zihin
 Gizlilik: https://enesileri.github.io/nextapps-legal/zihin/
 
 ### Yörünge: Tek Dokunuş Oyunu
