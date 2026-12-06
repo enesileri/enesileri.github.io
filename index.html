@@ -395,20 +395,20 @@ const $=s=>document.querySelector(s);
 const t=k=>I18N[lang][k]||k;
 
 function buildStatic(){
-  const track=$('#track'); const row=APPS.map(a=>`<a href="#uygulamalar" data-go="${a.id}"><img src="assets/apps/${a.id}-icon.png" alt="" width="46" height="46" loading="lazy">${a.name.split(':')[0]}</a>`).join('');
+  const track=$('#track'); const row=APPS.map(a=>`<a href="#uygulamalar" data-go="${a.id}"><img src="assets/apps/${a.legal}-icon.png" alt="" width="46" height="46" loading="lazy">${a.name.split(':')[0]}</a>`).join('');
   track.innerHTML=row+row;
-  $('#tabs').innerHTML=APPS.map((a,i)=>`<button class="tab" role="tab" data-i="${i}" aria-selected="false"><img src="assets/apps/${a.id}-icon.png" alt="" width="40" height="40">${a.name.split(':')[0]}</button>`).join('');
+  $('#tabs').innerHTML=APPS.map((a,i)=>`<button class="tab" role="tab" data-i="${i}" aria-selected="false"><img src="assets/apps/${a.legal}-icon.png" alt="" width="40" height="40">${a.name.split(':')[0]}</button>`).join('');
 }
 function renderPanel(animate){
   const a=APPS[cur]; const p=$('#panel');
   p.style.setProperty('--accent',a.c);
   document.querySelectorAll('.tab').forEach((b,i)=>{b.classList.toggle('on',i===cur);b.setAttribute('aria-selected',i===cur);if(i===cur)b.style.setProperty('--accent',a.c)});
-  const imgs=[1,2,3,4].map(n=>`assets/apps/${a.id}-${n}.webp`);
+  const imgs=[1,2,3,4].map(n=>`assets/apps/${a.legal}-${n}.webp`);
   const L=imgs[(shot+3)%4], R=imgs[(shot+1)%4];
   p.innerHTML=`
-   <img class="big" src="assets/apps/${a.id}-icon.png" alt="">
+   <img class="big" src="assets/apps/${a.legal}-icon.png" alt="">
    <div class="${animate?'fade':''}">
-     <div class="app-head"><img src="assets/apps/${a.id}-icon.png" alt="" width="76" height="76"><div><h3>${a.name}</h3><div class="chips"><span class="chip">${a.cat[lang]}</span>${a.play?`<a class="chip st" href="${a.play}" target="_blank" rel="noopener">${a.st[lang]}</a>`:`<span class="chip st">${a.st[lang]}</span>`}<span class="chip">${a.lang[lang]}</span></div></div></div>
+     <div class="app-head"><img src="assets/apps/${a.legal}-icon.png" alt="" width="76" height="76"><div><h3>${a.name}</h3><div class="chips"><span class="chip">${a.cat[lang]}</span>${a.play?`<a class="chip st" href="${a.play}" target="_blank" rel="noopener">${a.st[lang]}</a>`:`<span class="chip st">${a.st[lang]}</span>`}<span class="chip">${a.lang[lang]}</span></div></div></div>
      <p class="tag">${a.tag[lang]}</p>
      <ul class="feat">${a.f[lang].map(x=>`<li>${x}</li>`).join('')}</ul>
      <div class="links2"><a href="${LEGAL}${a.legal}/" target="_blank" rel="noopener">${t('priv')}</a></div>
