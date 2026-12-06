@@ -1,0 +1,15 @@
+# slug: (renk, [(başlık satırları, alt başlık) × 4]) — başlıklar ham ekran görüntüsünün içeriğiyle eşleşir.
+SPEC = {
+ 'apartimiz': ('#F2A541', [(['Apartman yönetimi','cebinde'],'Aidat, gider ve duyurular tek yerde'),(['Daire bakiyeleri','net'],'Kim ödedi, kim ödemedi'),(['Şeffaf gider','defteri'],'Aylık gelir, gider ve net durum'),(['Onay ve','borçlu özeti'],'Bekleyen kayıtlar tek bakışta')]),
+ 'bilyerayi': ('#3B82F6', [(['Bilyeleri','rayda sırala'],'Renkleri kutularına ayır'),(['Tüpten rayına','dikkatli bırak'],'Zamanlamayı yakala'),(['Kutuları','doldur'],'Az hamleyle 3 yıldız'),(['Kolay öğren','hemen oyna'],'Kısa rehber, internetsiz')]),
+ 'damlazinciri': ('#22C7E0', [(['Dokun, büyüt,','patlat'],'Zincirleme reaksiyon kur'),(['Damlaları','büyüt'],'Her seviye çözülebilir'),(['Zincir kur','puanı artır'],'En az dokunuşla 3 yıldız'),(['Günün','meydan okuması'],'Seri yap, rekor kır')]),
+ 'doludolu': ('#06B6D4', [(['Basılı tut,','doldur'],'Tam çizgide bırak'),(['Musluk açık','dikkatli ol'],'Taşırmadan doldur'),(['Bardakları','tam doldur'],'Hassas zamanlama, yüksek puan'),(['Kolay öğren','hemen oyna'],'Kısa rehber, internetsiz')]),
+ 'karekod': ('#2EC4A0', [(['QR ve barkod','okuyucu'],'İnternetsiz, cihazda okur'),(['Wi-Fi QR\'ını','paylaş'],'Okut, şifreyi kopyala'),(['QR oluştur','ve paylaş'],'Metin, bağlantı, Wi-Fi, kişi'),(['Geçmişin','cebinde'],'Türe göre süz, yıldızla, CSV aktar')]),
+ 'mutlugun': ('#F43F5E', [(['Düğününü','planla'],'Geri sayım ve ilerleme'),(['Yapılacaklar','zamanında'],'Tarihine göre hazır liste'),(['Bütçe ve','ödemeler'],'Kim neyi ne zaman ödedi'),(['Davetli listesi','ve masalar'],'Diyet ve +1 notları')]),
+ 'netlik': ('#4F7CFF', [(['Soru takibi','ve günlük plan'],'Zayıf derslere göre program'),(['Soru sayın','derse göre'],'30 günlük başarı grafiği'),(['Deneme netlerin','grafikte'],'Puan tahmini ve gelişim'),(['Yanlış defteri','aralıklı tekrar'],'Eksiklerini kalıcı kapat')]),
+ 'pikap': ('#EC4899', [(['Cebinde','DJ stüdyosu'],'İki deck, mikser, efektler'),(['Akıllı Mix','yanında'],'Uyum puanı ve geçiş önerisi'),(['Otomatik','geçiş'],'Parçalar kesintisiz aksın'),(['Mikser ve','deck kontrolü'],'Tempo, EQ, filtre')]),
+ 'piyasa': ('#F59E0B', [(['Piyasa','tek ekranda'],'Altın, döviz, borsa ve kripto'),(['Altın','fiyatları'],'Gram, çeyrek, yarım, tam'),(['Döviz','kurları'],'Dolar, euro, sterlin ve daha fazlası'),(['Borsa','endeksleri'],'BIST 100 ve hisseler')]),
+ 'tasavi': ('#2EC4A0', [(['Üçünü bul,','tepsiyi boşalt'],'Aynı simgeden üç taş eşleştir'),(['Katmanlar','zorlaşıyor'],'Her seviye çözülebilir'),(['Güçlendiriciler','yanında'],'Geri al, karıştır, 3\'ü çıkar'),(['İstatistik ve','rekorlar'],'Günün meydan okuması')]),
+ 'yorunge': ('#8B5CF6', [(['Dokun, yörünge','değiştir'],'Kristalleri topla'),(['Tek parmakla','oyna'],'Engellerden kaç'),(['Zamanlamayı','yakala'],'Kolay öğren, bırakması zor'),(['Kolay öğren','hemen oyna'],'Kısa rehber, internetsiz')]),
+ 'zihin': ('#2EE6C5', [(['Beynini','günlük çalıştır'],'Hafıza, hız, dikkat oyunları'),(['Renk Tuzağı','dikkat'],'Yazının rengini seç'),(['Hafıza Izgarası','ezber'],'Desenleri aklında tut'),(['Hızlı Hesap','refleks'],'Doğru sonucu hemen bul')]),
+}
