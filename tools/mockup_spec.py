@@ -12,4 +12,6 @@ SPEC = {
  'tasavi': ('#2EC4A0', [(['Üçünü bul,','tepsiyi boşalt'],'Aynı simgeden üç taş eşleştir'),(['Katmanlar','zorlaşıyor'],'Her seviye çözülebilir'),(['Güçlendiriciler','yanında'],'Geri al, karıştır, 3\'ü çıkar'),(['İstatistik ve','rekorlar'],'Günün meydan okuması')]),
  'yorunge': ('#8B5CF6', [(['Dokun, yörünge','değiştir'],'Kristalleri topla'),(['Tek parmakla','oyna'],'Engellerden kaç'),(['Zamanlamayı','yakala'],'Kolay öğren, bırakması zor'),(['Kolay öğren','hemen oyna'],'Kısa rehber, internetsiz')]),
  'zihin': ('#2EE6C5', [(['Beynini','günlük çalıştır'],'Hafıza, hız, dikkat oyunları'),(['Renk Tuzağı','dikkat'],'Yazının rengini seç'),(['Hafıza Izgarası','ezber'],'Desenleri aklında tut'),(['Hızlı Hesap','refleks'],'Doğru sonucu hemen bul')]),
+ 'pastanedefteri': ('#E5588B', [(['Pastanın','maliyetini bil'],'Malzemeden satış fiyatına'),(['Sipariş defteri','elinin altında'],'Teslim tarihi ve kapora takibi'),(['Tarifler ve','porsiyon'],'Kalıba göre otomatik hesap'),(['Kâr ve gider','özeti'],'Aylık kazancını gör')]),
+ 'cvhazir': ('#3B82F6', [(['CV ATS ile','uyumlu mu?'],'Saniyeler içinde uyumluluk taraması'),(['Eksikleri','gör'],'Anahtar kelime ve biçim önerileri'),(['PDF CV','oluştur'],'Temiz, okunur, ATS dostu şablon'),(['Yapay zekâyla','iyileştir'],'İlk kullanım ücretsiz')]),
 }
