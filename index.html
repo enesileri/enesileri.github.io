@@ -6,7 +6,7 @@
 <title>NextApps — Bir sonraki adım</title>
 <meta name="description" content="NextApps; günlük hayatı kolaylaştıran küçük, odaklı ve gizliliğe saygılı mobil uygulamalar geliştirir. Kombinle, Kasada Şok Olma, Kelime Avı, Lisan, Koro, Hüdhüd, 66 Günde ve Yanındayım.">
 <meta property="og:title" content="NextApps — Bir sonraki adım">
-<meta property="og:description" content="Küçük, odaklı, gizliliğe saygılı mobil uygulamalar. Yirmi bir uygulama, tek vizyon.">
+<meta property="og:description" content="Küçük, odaklı, gizliliğe saygılı mobil uygulamalar. Yirmi altı uygulama, tek vizyon.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://enesileri.github.io/">
 <meta property="og:image" content="https://enesileri.github.io/assets/og.png">
@@ -206,7 +206,7 @@ footer{border-top:1px solid var(--line);padding:46px 0 60px;color:var(--slate);f
   <div class="glow a"></div><div class="glow b"></div><div class="dots"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="pill rv"><i></i><span data-i="pill">Yirmi bir uygulama, tek vizyon</span></span>
+      <span class="pill rv"><i></i><span data-i="pill">Yirmi altı uygulama, tek vizyon</span></span>
       <h1 class="rv d1"><span data-i="h1a">Bir sonraki</span><br><span class="grad" data-i="h1b">adım.</span></h1>
       <p class="lead rv d2" data-i="lead">NextApps; günlük hayatı sadeleştiren küçük, odaklı ve gizliliğe saygılı mobil uygulamalar geliştirir. Her biri tek bir şeyi iyi yapar ve seni bir sonraki adıma taşır.</p>
       <div class="cta rv d3">
@@ -248,7 +248,7 @@ footer{border-top:1px solid var(--line);padding:46px 0 60px;color:var(--slate);f
 <section class="pad show" id="uygulamalar">
   <div class="wrap">
     <div class="eyebrow rv" data-i="a_eye">Uygulamalar</div>
-    <h2 class="rv d1" data-i="a_h">Yirmi bir uygulama. Her biri bir sonraki adım.</h2>
+    <h2 class="rv d1" data-i="a_h">Yirmi altı uygulama. Her biri bir sonraki adım.</h2>
     <p class="sub rv d2" data-i="a_sub">Alışverişten dile, müzikten ibadete, alışkanlıktan aile bakımına. Birini seç ve içine bak.</p>
     <div class="tabs" id="tabs" role="tablist"></div>
     <div class="panel" id="panel" aria-live="polite"></div>
@@ -373,26 +373,31 @@ const APPS=[
   cat:{tr:'İş ve Kariyer',en:'Career'},st:{tr:'Yakında',en:'Coming soon'},lang:{tr:'Türkçe',en:'Turkish'},
   tag:{tr:'CV’n ATS’ye takılmasın: tara, PDF üret, yapay zekâyla iyileştir.',en:'Don’t let ATS reject your CV: scan, make a PDF, improve it with AI.'},
   f:{tr:['ATS uyumluluk taraması ve eksik anahtar kelime önerileri','Temiz, okunur PDF CV oluşturma','Yapay zekâ ile CV iyileştirme (1 ücretsiz kullanım, sonrası ücretli)'],en:['ATS compatibility scan with keyword tips','Clean PDF CV builder','AI improvement: 1 free use, then paid']}},
+ {id:'mulakatprovasi',legal:'mulakatprovasi',name:'Mülakat Provası: AI Koç',c:'#4F7CFF',cat:{tr:'İş ve Kariyer',en:'Career'},st:{tr:'Yakında',en:'Coming soon'},lang:{tr:'TR · EN',en:'TR · EN'},tag:{tr:'İş mülakatına sesli prova: AI koçtan anında puan ve daha güçlü yanıt.',en:'Practise interviews out loud: instant AI score and a stronger answer.'},f:{tr:['Sesli prova mülakatı, 10 soru','Davranışsal ve durum soruları','AI puanı, prova geçmişi'],en:['Voice mock interview, 10 questions','Behavioral and situational questions','AI score and history']}},
+ {id:'minikadimlar',legal:'minikadimlar',name:'Minik Adımlar: Gelişim Koçu',c:'#FF8A65',cat:{tr:'Ebeveynlik',en:'Parenting'},st:{tr:'Yakında',en:'Coming soon'},lang:{tr:'TR · EN',en:'TR · EN'},tag:{tr:'0–5 yaş için günlük oyun fikirleri, gün rutini ve anı günlüğü.',en:'Daily play ideas, routine and journal for ages 0–5.'},f:{tr:['Yaşa uygun günlük etkinlikler','Gün rutini','Reklamsız, veriler cihazda'],en:['Age-right daily activities','Daily routine','No ads, data on device']}},
+ {id:'ilacsaati',legal:'ilacsaati',name:'İlaç Saati: İlaç Hatırlatıcı',c:'#FB7185',cat:{tr:'Sağlık',en:'Health'},st:{tr:'Yakında',en:'Coming soon'},lang:{tr:'TR · EN',en:'TR · EN'},tag:{tr:'İlacını saatinde al: hatırlatma, doz kaydı ve bitiyor uyarısı.',en:'Take your pills on time: reminders, dose log and refill alerts.'},f:{tr:['Saatinde hatırlatma','Alındı kaydı ve bitiyor uyarısı','Doktor için 30 günlük rapor'],en:['On-time reminders','Dose log and refill alerts','30-day report for your doctor']}},
+ {id:'calisthenicspath',legal:'calisthenicspath',name:'Çıta: Kalistenik Planı',c:'#FF6B35',cat:{tr:'Sağlık ve Fitness',en:'Health & Fitness'},st:{tr:'Yakında',en:'Coming soon'},lang:{tr:'TR · EN',en:'TR · EN'},tag:{tr:'Seviyene göre kalistenik planı: beceri ağacında adım adım yüksel.',en:'Calisthenics plan for your level: climb the skill tree step by step.'},f:{tr:['Bugünkü antrenman','Beceri ağaçları','İlerleme grafikleri'],en:['Today’s workout','Skill trees','Progress charts']}},
+ {id:'nextacademy',legal:'nextacademy',name:'Next Akademi: Yapay Zekâ Dersleri',c:'#2BE37C',cat:{tr:'Eğitim',en:'Education'},st:{tr:'Yakında',en:'Coming soon'},lang:{tr:'EN',en:'EN'},tag:{tr:'Yapay zekâyı işte kullanmayı kısa, oyunlaştırılmış derslerle öğren.',en:'Learn to use AI at work with short, gamified lessons.'},f:{tr:['Kısa etkileşimli dersler','XP ve günlük seri','Anında geri bildirim'],en:['Short interactive lessons','XP and daily streak','Instant feedback']}},
 ];
 const I18N={
- tr:{nav_vision:'Vizyon',nav_apps:'Uygulamalar',nav_contact:'İletişim',pill:'Yirmi bir uygulama, tek vizyon',h1a:'Bir sonraki',h1b:'adım.',
+ tr:{nav_vision:'Vizyon',nav_apps:'Uygulamalar',nav_contact:'İletişim',pill:'Yirmi altı uygulama, tek vizyon',h1a:'Bir sonraki',h1b:'adım.',
   lead:'NextApps; günlük hayatı sadeleştiren küçük, odaklı ve gizliliğe saygılı mobil uygulamalar geliştirir. Her biri tek bir şeyi iyi yapar ve seni bir sonraki adıma taşır.',
   cta1:'Uygulamaları keşfet',cta2:'Vizyonumuz',m1:'uygulama',m2:'dil desteği',m3:'Google Play',
   v_eye:'Next Steps vizyonu',v_h:'Büyük değişim, küçük adımlarla başlar.',v_sub:'Hayatı karmaşıklaştıran değil, hafifleten yazılımlara inanıyoruz. Bu yüzden her uygulamamızı aynı üç ilkeyle tasarlıyoruz.',
   p1h:'Küçük ve odaklı',p1p:'Bir uygulama, bir sorun. Gereksiz ekran ve karmaşık menü yok; ne yapacağını ilk dakikada anlarsın.',
   p2h:'Gizlilik önce',p2p:'Verin mümkün olduğunca cihazında kalır. İzinleri yalnızca gerektiğinde ister, ne topladığımızı açıkça yazarız.',
   p3h:'Her gün bir adım',p3p:'Seriler, hatırlatıcılar ve küçük hedeflerle alışkanlığı büyük çabaya değil, düzenli bir adıma dönüştürürüz.',
-  a_eye:'Uygulamalar',a_h:'Yirmi bir uygulama. Her biri bir sonraki adım.',a_sub:'Alışverişten dile, müzikten ibadete, alışkanlıktan aile bakımına. Birini seç ve içine bak.',
+  a_eye:'Uygulamalar',a_h:'Yirmi altı uygulama. Her biri bir sonraki adım.',a_sub:'Alışverişten dile, müzikten ibadete, alışkanlıktan aile bakımına. Birini seç ve içine bak.',
   priv:'Gizlilik politikası',del:'Hesap silme',c_h:'Bir sonraki adımı birlikte atalım.',c_sub:'Geri bildirim, öneri ya da iş birliği için bize yaz. Her mesajı okuruz.',f_tag:'Bir sonraki adım.',
   legal:'Gizlilik ve yasal'},
- en:{nav_vision:'Vision',nav_apps:'Apps',nav_contact:'Contact',pill:'Twenty-one apps, one vision',h1a:'The next',h1b:'step.',
+ en:{nav_vision:'Vision',nav_apps:'Apps',nav_contact:'Contact',pill:'Twenty-six apps, one vision',h1a:'The next',h1b:'step.',
   lead:'NextApps builds small, focused, privacy-respecting mobile apps that simplify everyday life. Each does one thing well and carries you to the next step.',
   cta1:'Explore the apps',cta2:'Our vision',m1:'apps',m2:'languages',m3:'Google Play',
   v_eye:'The Next Steps vision',v_h:'Big change starts with small steps.',v_sub:'We believe in software that lightens life instead of complicating it. That is why every app we make follows the same three principles.',
   p1h:'Small and focused',p1p:'One app, one problem. No clutter, no maze of menus; you understand what it does within the first minute.',
   p2h:'Privacy first',p2p:'Your data stays on your device wherever possible. We ask for permissions only when needed and say plainly what we collect.',
   p3h:'One step a day',p3p:'With streaks, reminders and tiny goals, we turn habits from a heroic effort into a regular step.',
-  a_eye:'Apps',a_h:'Twenty-one apps. Each one a next step.',a_sub:'From shopping to language, music to prayer, habits to family care. Pick one and look inside.',
+  a_eye:'Apps',a_h:'Twenty-six apps. Each one a next step.',a_sub:'From shopping to language, music to prayer, habits to family care. Pick one and look inside.',
   priv:'Privacy policy',del:'Delete account',c_h:'Let’s take the next step together.',c_sub:'Feedback, ideas or collaboration — write to us. We read every message.',f_tag:'The next step.',
   legal:'Privacy & legal'}
 };
