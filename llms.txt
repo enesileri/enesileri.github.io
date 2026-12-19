@@ -30,7 +30,7 @@
 - [Pastane Defteri: Maliyet ve Sipariş](https://enesileri.github.io/apps/pastanedefteri/): Pastane Defteri, pasta ve ev pastacıları için maliyet hesabı, tarif ve sipariş defteridir. Yakında.
 - [CV Hazır: ATS Tarama ve PDF CV](https://enesileri.github.io/apps/cvhazir/): CV Hazır, CV’nin ATS uyumluluğunu tarar, PDF CV üretir ve yapay zekâ ile iyileştirir; ilk kullanım ücretsiz. Yakında.
 - [Next Akademi: Yapay Zekâ Dersleri](https://enesileri.github.io/apps/nextacademy/): Yapay zekâyı işte kullanmayı kısa, oyunlaştırılmış derslerle öğren. Yakında.
-- [Çıta: Kalistenik Planı](https://enesileri.github.io/apps/calisthenicspath/): Seviyene göre kalistenik planı: beceri ağacında adım adım yüksel. Yakında.
+- [Çıta: Kalistenik Antrenman](https://enesileri.github.io/apps/cita/): Seviyene göre kalistenik planı: beceri ağacında adım adım yüksel. Yakında.
 - [İlaç Saati: İlaç Hatırlatıcı](https://enesileri.github.io/apps/ilacsaati/): İlacını saatinde al: hatırlatma, doz kaydı ve bitiyor uyarısı. Yakında.
 - [Minik Adımlar: Gelişim Koçu](https://enesileri.github.io/apps/minikadimlar/): 0–5 yaş için günlük oyun fikirleri, gün rutini ve anı günlüğü. Yakında.
 - [Mülakat Provası: AI Koç](https://enesileri.github.io/apps/mulakatprovasi/): İş mülakatına sesli prova: AI koçtan anında puan ve daha güçlü yanıt. Yakında.

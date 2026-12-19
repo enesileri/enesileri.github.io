@@ -3,7 +3,7 @@
 # Hedef: assets/apps/<slug>-1..4.webp (520 px genişlik). Kullanım: bash tools/sync_store_shots.sh [klasör...]
 set -e
 SITE="$(cd "$(dirname "$0")/.." && pwd)"; DEV="$SITE/../.."
-slug(){ case $1 in next-akademi) echo nextacademy;; cita) echo calisthenicspath;; *) echo "${1//-/}";; esac; }
+slug(){ case $1 in next-akademi) echo nextacademy;; *) echo "${1//-/}";; esac; }
 for app in ${@:-$(ls "$DEV")}; do
   src="$DEV/$app/store/screenshots_pro/tr/phone"; [ -d "$src" ] || src="$DEV/$app/store/screenshots_pro/en/phone"; [ -d "$src" ] || src="$DEV/$app/store/screenshots_pro/phone"
   [ -f "$src/01.png" ] || continue
