@@ -383,10 +383,10 @@ Gizlilik: https://enesileri.github.io/nextapps-legal/yanindayim/
 
 ## Pastane Defteri: Maliyet ve Sipariş
 Pasta ve ev pastacıları için maliyet, tarif ve sipariş defteri; pastacı pazarı yakında.
-Kategori: Yemek ve İçecek. Paket: com.nextapps.pastanedefteri. Durum: yakında.
+Kategori: Yemek ve İçecek. Paket: com.nextapps.pastanedefteri. İndir: https://play.google.com/store/apps/details?id=com.nextapps.pastanedefteri
 Gizlilik: https://enesileri.github.io/nextapps-legal/pastanedefteri/
 
 ## CV Hazır: ATS Tarama ve PDF CV
 ATS uyumluluk taraması, PDF CV ve yapay zekâ ile CV iyileştirme (1 ücretsiz kullanım, sonra ücretli).
-Kategori: İş ve Kariyer. Paket: com.nextapps.cvhazir. Durum: yakında.
+Kategori: İş ve Kariyer. Paket: com.nextapps.cvhazir. İndir: https://play.google.com/store/apps/details?id=com.nextapps.cvhazir
 Gizlilik: https://enesileri.github.io/nextapps-legal/cvhazir/
